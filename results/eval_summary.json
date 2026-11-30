@@ -1,0 +1,519 @@
+{
+  "meta": {
+    "split": "test",
+    "models": {
+      "ours": "/content/export/24L-dropin",
+      "ours-auto": "/content/export/24L-auto",
+      "audeering": "audeering/wav2vec2-large-robust-24-ft-age-gender,audeering/wav2vec2-large-robust-6-ft-age-gender"
+    },
+    "n_clips": 33943,
+    "dtype": "torch.float32"
+  },
+  "tables": {
+    "all": {
+      "ours": {
+        "n": 33943,
+        "age_mae": 6.954357715297551,
+        "n_age": 32790,
+        "decade_acc": 0.4377249161329674,
+        "gender_uar": 0.9579877703040568,
+        "gender_acc": 0.9752461322081575,
+        "recall": {
+          "female": 0.9718086791257523,
+          "male": 0.9771546317864183,
+          "child": 0.925
+        },
+        "n_gender": 31995,
+        "child_recall": 0.925,
+        "child_precision": 0.7370517928286853,
+        "adult_fm_acc": 0.9773234785343607
+      },
+      "ours-auto": {
+        "n": 33943,
+        "age_mae": 6.930797583081076,
+        "n_age": 32790,
+        "decade_acc": 0.43955474229948155,
+        "gender_uar": 0.9581584141590653,
+        "gender_acc": 0.9754336615096109,
+        "recall": {
+          "female": 0.9722310210115088,
+          "male": 0.9772442214656871,
+          "child": 0.925
+        },
+        "n_gender": 31995,
+        "child_recall": 0.925,
+        "child_precision": 0.7341269841269841,
+        "adult_fm_acc": 0.9775750904230225
+      },
+      "audeering-24L": {
+        "n": 33943,
+        "age_mae": 9.676404218843532,
+        "n_age": 32790,
+        "decade_acc": 0.33879231473010063,
+        "gender_uar": 0.6977262725882389,
+        "gender_acc": 0.9489295202375371,
+        "recall": {
+          "female": 0.9635730123535001,
+          "male": 0.9496058054112166,
+          "child": 0.18
+        },
+        "n_gender": 31995,
+        "child_recall": 0.18,
+        "child_precision": 0.10975609756097561,
+        "adult_fm_acc": 0.9608743513130995
+      },
+      "audeering-6L": {
+        "n": 33943,
+        "age_mae": 9.320810832818967,
+        "n_age": 32790,
+        "decade_acc": 0.35019823116803905,
+        "gender_uar": 0.6950290108111942,
+        "gender_acc": 0.9574308485700891,
+        "recall": {
+          "female": 0.9541759053954176,
+          "male": 0.9659111270381652,
+          "child": 0.165
+        },
+        "n_gender": 31995,
+        "child_recall": 0.165,
+        "child_precision": 0.13983050847457626,
+        "adult_fm_acc": 0.9672590029878911
+      }
+    },
+    "source=cv": {
+      "ours": {
+        "n": 32306,
+        "age_mae": 7.000720664153613,
+        "n_age": 32118,
+        "decade_acc": 0.43576810511239805,
+        "gender_uar": 0.9771670262798324,
+        "gender_acc": 0.9782264971341985,
+        "recall": {
+          "female": 0.9746475670759436,
+          "male": 0.9796864854837214
+        },
+        "n_gender": 30358,
+        "adult_fm_acc": 0.9782264971341985
+      },
+      "ours-auto": {
+        "n": 32306,
+        "age_mae": 6.977738382035541,
+        "n_age": 32118,
+        "decade_acc": 0.4376673516408245,
+        "gender_uar": 0.9774639691904041,
+        "gender_acc": 0.9784570788589498,
+        "recall": {
+          "female": 0.9751023192360164,
+          "male": 0.9798256191447917
+        },
+        "n_gender": 30358,
+        "adult_fm_acc": 0.9784570788589498
+      },
+      "audeering-24L": {
+        "n": 32306,
+        "age_mae": 9.711258730249543,
+        "n_age": 32118,
+        "decade_acc": 0.3373497727131204,
+        "gender_uar": 0.9564607022384005,
+        "gender_acc": 0.9537848343105606,
+        "recall": {
+          "female": 0.9628240109140518,
+          "male": 0.9500973935627492
+        },
+        "n_gender": 30358,
+        "child_precision": 0.0,
+        "adult_fm_acc": 0.9611634495026022
+      },
+      "audeering-6L": {
+        "n": 32306,
+        "age_mae": 9.324362141682466,
+        "n_age": 32118,
+        "decade_acc": 0.3500840650102746,
+        "gender_uar": 0.9602484774913709,
+        "gender_acc": 0.9629422228078266,
+        "recall": {
+          "female": 0.9538426557526148,
+          "male": 0.966654299230127
+        },
+        "n_gender": 30358,
+        "child_precision": 0.0,
+        "adult_fm_acc": 0.967883259766783
+      }
+    },
+    "source=libritts_r": {
+      "ours": {
+        "n": 965,
+        "gender_uar": 0.9655551253073023,
+        "gender_acc": 0.9626943005181348,
+        "recall": {
+          "female": 0.978891820580475,
+          "male": 0.9522184300341296
+        },
+        "n_gender": 965,
+        "adult_fm_acc": 0.9626943005181348
+      },
+      "ours-auto": {
+        "n": 965,
+        "gender_uar": 0.9655551253073023,
+        "gender_acc": 0.9626943005181348,
+        "recall": {
+          "female": 0.978891820580475,
+          "male": 0.9522184300341296
+        },
+        "n_gender": 965,
+        "adult_fm_acc": 0.9626943005181348
+      },
+      "audeering-24L": {
+        "n": 965,
+        "gender_uar": 0.9612889137032068,
+        "gender_acc": 0.9575129533678757,
+        "recall": {
+          "female": 0.978891820580475,
+          "male": 0.9436860068259386
+        },
+        "n_gender": 965,
+        "adult_fm_acc": 0.9575129533678757
+      },
+      "audeering-6L": {
+        "n": 965,
+        "gender_uar": 0.9593460426666187,
+        "gender_acc": 0.9585492227979274,
+        "recall": {
+          "female": 0.9630606860158312,
+          "male": 0.9556313993174061
+        },
+        "n_gender": 965,
+        "adult_fm_acc": 0.9585492227979274
+      }
+    },
+    "source=speechocean": {
+      "ours": {
+        "n": 480,
+        "age_mae": 4.556486038351432,
+        "n_age": 480,
+        "decade_acc": 0.5479166666666667,
+        "gender_uar": 0.7493055555555556,
+        "gender_acc": 0.80625,
+        "recall": {
+          "female": 0.8229166666666666,
+          "male": 0.5,
+          "child": 0.925
+        },
+        "n_gender": 480,
+        "child_recall": 0.925,
+        "child_precision": 0.7370517928286853,
+        "adult_fm_acc": 0.9214285714285714
+      },
+      "ours-auto": {
+        "n": 480,
+        "age_mae": 4.445409511153897,
+        "n_age": 480,
+        "decade_acc": 0.5416666666666666,
+        "gender_uar": 0.7455176767676767,
+        "gender_acc": 0.8041666666666667,
+        "recall": {
+          "female": 0.8229166666666666,
+          "male": 0.48863636363636365,
+          "child": 0.925
+        },
+        "n_gender": 480,
+        "child_recall": 0.925,
+        "child_precision": 0.7341269841269841,
+        "adult_fm_acc": 0.925
+      },
+      "audeering-24L": {
+        "n": 480,
+        "age_mae": 9.764678398442145,
+        "n_age": 480,
+        "decade_acc": 0.3145833333333333,
+        "gender_uar": 0.648699494949495,
+        "gender_acc": 0.6041666666666666,
+        "recall": {
+          "female": 0.9479166666666666,
+          "male": 0.8181818181818182,
+          "child": 0.18
+        },
+        "n_gender": 480,
+        "child_recall": 0.18,
+        "child_precision": 0.9,
+        "adult_fm_acc": 0.9142857142857143
+      },
+      "audeering-6L": {
+        "n": 480,
+        "age_mae": 10.883415332250298,
+        "n_age": 480,
+        "decade_acc": 0.2916666666666667,
+        "gender_uar": 0.6402272727272728,
+        "gender_acc": 0.59375,
+        "recall": {
+          "female": 0.9375,
+          "male": 0.8181818181818182,
+          "child": 0.165
+        },
+        "n_gender": 480,
+        "child_recall": 0.165,
+        "child_precision": 0.9428571428571428,
+        "adult_fm_acc": 0.9071428571428571
+      }
+    },
+    "source=vctk": {
+      "ours": {
+        "n": 192,
+        "age_mae": 5.193384869334598,
+        "n_age": 192,
+        "decade_acc": 0.4895833333333333,
+        "gender_uar": 0.9903846153846154,
+        "gender_acc": 0.9895833333333334,
+        "recall": {
+          "female": 0.9807692307692307,
+          "male": 1.0
+        },
+        "n_gender": 192,
+        "adult_fm_acc": 0.9895833333333334
+      },
+      "ours-auto": {
+        "n": 192,
+        "age_mae": 5.29195223779728,
+        "n_age": 192,
+        "decade_acc": 0.5,
+        "gender_uar": 0.9903846153846154,
+        "gender_acc": 0.9895833333333334,
+        "recall": {
+          "female": 0.9807692307692307,
+          "male": 1.0
+        },
+        "n_gender": 192,
+        "adult_fm_acc": 0.9895833333333334
+      },
+      "audeering-24L": {
+        "n": 192,
+        "age_mae": 3.6252125337099037,
+        "n_age": 192,
+        "decade_acc": 0.640625,
+        "gender_uar": 1.0,
+        "gender_acc": 1.0,
+        "recall": {
+          "female": 1.0,
+          "male": 1.0
+        },
+        "n_gender": 192,
+        "adult_fm_acc": 1.0
+      },
+      "audeering-6L": {
+        "n": 192,
+        "age_mae": 4.820232198418428,
+        "n_age": 192,
+        "decade_acc": 0.515625,
+        "gender_uar": 0.9903846153846154,
+        "gender_acc": 0.9895833333333334,
+        "recall": {
+          "female": 0.9807692307692307,
+          "male": 1.0
+        },
+        "n_gender": 192,
+        "child_precision": 0.0,
+        "adult_fm_acc": 1.0
+      }
+    },
+    "gender=female": {
+      "ours": {
+        "n": 9471,
+        "age_mae": 6.85005446702401,
+        "n_age": 8992,
+        "decade_acc": 0.42826957295373663,
+        "gender_uar": 0.9718086791257523,
+        "gender_acc": 0.9718086791257523,
+        "recall": {
+          "female": 0.9718086791257523
+        },
+        "n_gender": 9471,
+        "child_precision": 0.0,
+        "adult_fm_acc": 0.9742371449688523
+      },
+      "ours-auto": {
+        "n": 9471,
+        "age_mae": 6.792168059943118,
+        "n_age": 8992,
+        "decade_acc": 0.43305160142348753,
+        "gender_uar": 0.9722310210115088,
+        "gender_acc": 0.9722310210115088,
+        "recall": {
+          "female": 0.9722310210115088
+        },
+        "n_gender": 9471,
+        "child_precision": 0.0,
+        "adult_fm_acc": 0.9747650723260479
+      },
+      "audeering-24L": {
+        "n": 9471,
+        "age_mae": 8.085368871601013,
+        "n_age": 8992,
+        "decade_acc": 0.41436832740213525,
+        "gender_uar": 0.9635730123535001,
+        "gender_acc": 0.9635730123535001,
+        "recall": {
+          "female": 0.9635730123535001
+        },
+        "n_gender": 9471,
+        "child_precision": 0.0,
+        "adult_fm_acc": 0.9816281279695914
+      },
+      "audeering-6L": {
+        "n": 9471,
+        "age_mae": 8.799409306488824,
+        "n_age": 8992,
+        "decade_acc": 0.3457517793594306,
+        "gender_uar": 0.9541759053954176,
+        "gender_acc": 0.9541759053954176,
+        "recall": {
+          "female": 0.9541759053954176
+        },
+        "n_gender": 9471,
+        "child_precision": 0.0,
+        "adult_fm_acc": 0.9653679653679653
+      }
+    },
+    "gender=male": {
+      "ours": {
+        "n": 22324,
+        "age_mae": 7.038373196339772,
+        "n_age": 21650,
+        "decade_acc": 0.438568129330254,
+        "gender_uar": 0.9771546317864183,
+        "gender_acc": 0.9771546317864183,
+        "recall": {
+          "male": 0.9771546317864183
+        },
+        "n_gender": 22324,
+        "child_precision": 0.0,
+        "adult_fm_acc": 0.9786328614943558
+      },
+      "ours-auto": {
+        "n": 22324,
+        "age_mae": 7.026428265768441,
+        "n_age": 21650,
+        "decade_acc": 0.4397228637413395,
+        "gender_uar": 0.9772442214656871,
+        "gender_acc": 0.9772442214656871,
+        "recall": {
+          "male": 0.9772442214656871
+        },
+        "n_gender": 22324,
+        "child_precision": 0.0,
+        "adult_fm_acc": 0.9787672460132593
+      },
+      "audeering-24L": {
+        "n": 22324,
+        "age_mae": 10.319270686606338,
+        "n_age": 21650,
+        "decade_acc": 0.3097921478060046,
+        "gender_uar": 0.9496058054112166,
+        "gender_acc": 0.9496058054112166,
+        "recall": {
+          "male": 0.9496058054112166
+        },
+        "n_gender": 22324,
+        "child_precision": 0.0,
+        "adult_fm_acc": 0.9520695215911127
+      },
+      "audeering-6L": {
+        "n": 22324,
+        "age_mae": 9.548691593802278,
+        "n_age": 21650,
+        "decade_acc": 0.35136258660508085,
+        "gender_uar": 0.9659111270381652,
+        "gender_acc": 0.9659111270381652,
+        "recall": {
+          "male": 0.9659111270381652
+        },
+        "n_gender": 22324,
+        "child_precision": 0.0,
+        "adult_fm_acc": 0.9680612793406199
+      }
+    },
+    "gender=child": {
+      "ours": {
+        "n": 200,
+        "age_mae": 2.2519350520893933,
+        "n_age": 200,
+        "decade_acc": 0.825,
+        "gender_uar": 0.925,
+        "gender_acc": 0.925,
+        "recall": {
+          "child": 0.925
+        },
+        "n_gender": 200,
+        "child_recall": 0.925,
+        "child_precision": 1.0
+      },
+      "ours-auto": {
+        "n": 200,
+        "age_mae": 2.2446375530958176,
+        "n_age": 200,
+        "decade_acc": 0.815,
+        "gender_uar": 0.925,
+        "gender_acc": 0.925,
+        "recall": {
+          "child": 0.925
+        },
+        "n_gender": 200,
+        "child_recall": 0.925,
+        "child_precision": 1.0
+      },
+      "audeering-24L": {
+        "n": 200,
+        "age_mae": 14.246343463771046,
+        "n_age": 200,
+        "decade_acc": 0.125,
+        "gender_uar": 0.18,
+        "gender_acc": 0.18,
+        "recall": {
+          "child": 0.18
+        },
+        "n_gender": 200,
+        "child_recall": 0.18,
+        "child_precision": 1.0
+      },
+      "audeering-6L": {
+        "n": 200,
+        "age_mae": 15.05236511796713,
+        "n_age": 200,
+        "decade_acc": 0.115,
+        "gender_uar": 0.165,
+        "gender_acc": 0.165,
+        "recall": {
+          "child": 0.165
+        },
+        "n_gender": 200,
+        "child_recall": 0.165,
+        "child_precision": 1.0
+      }
+    },
+    "gender=unknown": {
+      "ours": {
+        "n": 1948,
+        "age_mae": 6.984873206341291,
+        "n_age": 1948,
+        "decade_acc": 0.4322381930184805
+      },
+      "ours-auto": {
+        "n": 1948,
+        "age_mae": 6.989003126136576,
+        "n_age": 1948,
+        "decade_acc": 0.42915811088295686
+      },
+      "audeering-24L": {
+        "n": 1948,
+        "age_mae": 9.406662415124062,
+        "n_age": 1948,
+        "decade_acc": 0.33418891170431214
+      },
+      "audeering-6L": {
+        "n": 1948,
+        "age_mae": 8.606495223189771,
+        "n_age": 1948,
+        "decade_acc": 0.38193018480492813
+      }
+    }
+  }
+}

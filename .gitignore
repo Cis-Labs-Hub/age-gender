@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.safetensors
+*.bin
+*.onnx
+*.parquet
+*.tgz
+artifacts/
+release/rendered/
+.DS_Store

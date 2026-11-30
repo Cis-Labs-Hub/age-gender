@@ -1,0 +1,273 @@
+{
+  "by_source": {
+    "cv": {
+      "test": {
+        "clips": 32306,
+        "speakers": 4846,
+        "hours": 45.34,
+        "age_clips": 32118,
+        "gender": {
+          "female": 8796,
+          "male": 21562,
+          "child": 0,
+          "unknown": 1948
+        }
+      },
+      "train": {
+        "clips": 187640,
+        "speakers": 41056,
+        "hours": 271.7,
+        "age_clips": 182206,
+        "gender": {
+          "female": 77667,
+          "male": 81415,
+          "child": 0,
+          "unknown": 28558
+        }
+      },
+      "val": {
+        "clips": 16369,
+        "speakers": 2439,
+        "hours": 23.24,
+        "age_clips": 16283,
+        "gender": {
+          "female": 4412,
+          "male": 10989,
+          "child": 0,
+          "unknown": 968
+        }
+      }
+    },
+    "libritts_r": {
+      "test": {
+        "clips": 965,
+        "speakers": 123,
+        "hours": 1.52,
+        "age_clips": 0,
+        "gender": {
+          "female": 379,
+          "male": 586,
+          "child": 0,
+          "unknown": 0
+        }
+      },
+      "train": {
+        "clips": 11975,
+        "speakers": 1041,
+        "hours": 19.06,
+        "age_clips": 0,
+        "gender": {
+          "female": 5952,
+          "male": 6023,
+          "child": 0,
+          "unknown": 0
+        }
+      },
+      "val": {
+        "clips": 473,
+        "speakers": 61,
+        "hours": 0.74,
+        "age_clips": 0,
+        "gender": {
+          "female": 240,
+          "male": 233,
+          "child": 0,
+          "unknown": 0
+        }
+      }
+    },
+    "speechocean": {
+      "test": {
+        "clips": 480,
+        "speakers": 60,
+        "hours": 0.54,
+        "age_clips": 480,
+        "gender": {
+          "female": 192,
+          "male": 88,
+          "child": 200,
+          "unknown": 0
+        }
+      },
+      "train": {
+        "clips": 1803,
+        "speakers": 170,
+        "hours": 1.83,
+        "age_clips": 1803,
+        "gender": {
+          "female": 308,
+          "male": 75,
+          "child": 1420,
+          "unknown": 0
+        }
+      },
+      "val": {
+        "clips": 160,
+        "speakers": 20,
+        "hours": 0.17,
+        "age_clips": 160,
+        "gender": {
+          "female": 64,
+          "male": 32,
+          "child": 64,
+          "unknown": 0
+        }
+      }
+    },
+    "vctk": {
+      "test": {
+        "clips": 192,
+        "speakers": 24,
+        "hours": 0.18,
+        "age_clips": 192,
+        "gender": {
+          "female": 104,
+          "male": 88,
+          "child": 0,
+          "unknown": 0
+        }
+      },
+      "train": {
+        "clips": 270,
+        "speakers": 77,
+        "hours": 0.25,
+        "age_clips": 270,
+        "gender": {
+          "female": 228,
+          "male": 42,
+          "child": 0,
+          "unknown": 0
+        }
+      },
+      "val": {
+        "clips": 64,
+        "speakers": 8,
+        "hours": 0.06,
+        "age_clips": 64,
+        "gender": {
+          "female": 24,
+          "male": 40,
+          "child": 0,
+          "unknown": 0
+        }
+      }
+    }
+  },
+  "cv_by_locale": {
+    "ca": {
+      "test": {
+        "clips": 5147,
+        "speakers": 719,
+        "hours": 7.94
+      },
+      "train": {
+        "clips": 42313,
+        "speakers": 6130,
+        "hours": 66.51
+      },
+      "val": {
+        "clips": 2606,
+        "speakers": 365,
+        "hours": 4.02
+      }
+    },
+    "de": {
+      "test": {
+        "clips": 3192,
+        "speakers": 477,
+        "hours": 4.53
+      },
+      "train": {
+        "clips": 16909,
+        "speakers": 4131,
+        "hours": 25.44
+      },
+      "val": {
+        "clips": 1625,
+        "speakers": 253,
+        "hours": 2.31
+      }
+    },
+    "en": {
+      "test": {
+        "clips": 14144,
+        "speakers": 2345,
+        "hours": 19.8
+      },
+      "train": {
+        "clips": 71102,
+        "speakers": 19331,
+        "hours": 103.91
+      },
+      "val": {
+        "clips": 7213,
+        "speakers": 1177,
+        "hours": 10.29
+      }
+    },
+    "es": {
+      "test": {
+        "clips": 2892,
+        "speakers": 519,
+        "hours": 4.26
+      },
+      "train": {
+        "clips": 13110,
+        "speakers": 4180,
+        "hours": 19.6
+      },
+      "val": {
+        "clips": 1584,
+        "speakers": 286,
+        "hours": 2.36
+      }
+    },
+    "fr": {
+      "test": {
+        "clips": 3186,
+        "speakers": 486,
+        "hours": 4.44
+      },
+      "train": {
+        "clips": 18333,
+        "speakers": 4123,
+        "hours": 26.76
+      },
+      "val": {
+        "clips": 1548,
+        "speakers": 230,
+        "hours": 2.15
+      }
+    },
+    "ja": {
+      "test": {
+        "clips": 3745,
+        "speakers": 516,
+        "hours": 4.39
+      },
+      "train": {
+        "clips": 25873,
+        "speakers": 4221,
+        "hours": 29.49
+      },
+      "val": {
+        "clips": 1793,
+        "speakers": 249,
+        "hours": 2.11
+      }
+    }
+  },
+  "licences": {
+    "vctk": "CC-BY-4.0",
+    "speechocean": "CC-BY-4.0",
+    "cv": "CC0-1.0",
+    "libritts_r": "CC-BY-4.0"
+  },
+  "provenance": {
+    "vctk": "VCTK 0.92, doi:10.7488/ds/2645, via hf:kth-tmh/vctk (mic1)",
+    "speechocean": "speechocean762 (OpenSLR SLR101, CC-BY-4.0) via hf:mispeech/speechocean762 (train+test pooled, re-split by speaker)",
+    "cv": "Mozilla Data Collective download (Common Voice scripted speech) cv-corpus-27.0-2026-09-11 locales=['ca', 'de', 'en', 'es', 'fr', 'ja']",
+    "libritts_r": "hf:mythicinfinity/libritts_r + LibriSpeech SPEAKERS.TXT (https://www.openslr.org/resources/12/raw-metadata.tar.gz)"
+  },
+  "n_shard_files": 41
+}
