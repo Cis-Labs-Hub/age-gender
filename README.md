@@ -87,5 +87,5 @@ Code: Apache-2.0 ([LICENSE](LICENSE)). The model class follows audeering's
 
 ---
 
-**Cis Labs**: independent AI research lab. Open models for speech and text, built for every language.
+**Cis Labs**: AI research lab. Open models for speech and text, built for every language.
 [huggingface.co/Cis-Labs](https://huggingface.co/Cis-Labs) · [github.com/Cis-Labs-Hub](https://github.com/Cis-Labs-Hub)
