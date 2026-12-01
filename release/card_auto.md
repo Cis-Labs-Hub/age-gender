@@ -79,5 +79,5 @@ options:
 {{common}}
 ---
 
-**Cis Labs**: Independent AI research lab: open models for speech and text, built for every language.
+**Cis Labs**: AI research lab: open models for speech and text, built for every language.
 [huggingface.co/Cis-Labs](https://huggingface.co/Cis-Labs) · [github.com/Cis-Labs-Hub](https://github.com/Cis-Labs-Hub)
